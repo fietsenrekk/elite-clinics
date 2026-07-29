@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fietsenrekk.github.io/elite-clinics/sitemap.xml
