@@ -1,0 +1,58 @@
+{
+  "note": {
+    "nl": "Elke behandeling begint met een consultatie. De definitieve prijs hangt af van wat er in uw geval nodig is — de bedragen hieronder zijn vanafprijzen of vaste tarieven per behandeling.",
+    "en": "Every treatment begins with a consultation. The final price depends on what is needed in your case — the amounts below are either starting prices or fixed rates per treatment."
+  },
+  "fromNote": {
+    "nl": "v.a. betekent vanafprijs: het tarief hangt af van de hoeveelheid product of het aantal zones.",
+    "en": "‘from’ means a starting price: the rate depends on the amount of product or the number of areas."
+  },
+  "groups": [
+    {
+      "id": "botox",
+      "nl": "Botox",
+      "en": "Botox",
+      "items": [
+        { "nl": "1 zone",              "en": "1 area",              "price": 140 },
+        { "nl": "2 zones",             "en": "2 areas",             "price": 220 },
+        { "nl": "3 zones",             "en": "3 areas",             "price": 290 },
+        { "nl": "Extra botox",         "en": "Additional botox",    "price": 20 },
+        { "nl": "Lipflip",             "en": "Lip flip",            "price": 90 },
+        { "nl": "Nose tip lift",       "en": "Nose tip lift",       "price": 90 },
+        { "nl": "Mondhoeken",          "en": "Mouth corners",       "price": 90 },
+        { "nl": "Face slimming",       "en": "Face slimming",       "price": 280 },
+        { "nl": "Nefertiti neck lift", "en": "Nefertiti neck lift", "price": 280, "from": true },
+        { "nl": "Hyperhidrose",        "en": "Hyperhidrosis",       "price": 350, "from": true },
+        { "nl": "Migrainebehandeling", "en": "Migraine treatment",  "price": 200, "from": true },
+        { "nl": "Radiesse (1,5 cc collageenstimulator)", "en": "Radiesse (1.5 cc collagen stimulator)", "price": 500 }
+      ]
+    },
+    {
+      "id": "fillers",
+      "nl": "Fillers",
+      "en": "Fillers",
+      "items": [
+        { "nl": "Lip 0,5 ml", "en": "Lip 0.5 ml", "price": 200 },
+        { "nl": "Lip 1 ml",   "en": "Lip 1 ml",   "price": 280 }
+      ]
+    },
+    {
+      "id": "contour",
+      "nl": "Gezichtscontour en meer",
+      "en": "Facial contour and more",
+      "items": [
+        { "nl": "1 ml",             "en": "1 ml",            "price": 280 },
+        { "nl": "2 ml",             "en": "2 ml",            "price": 500 },
+        { "nl": "Oplossen filler",  "en": "Dissolving",      "price": 150 },
+        { "nl": "PRP",              "en": "PRP",             "price": 250 },
+        { "nl": "Sculptra",         "en": "Sculptra",        "price": 550 },
+        { "nl": "Biostimulatie",    "en": "Biostimulation",  "price": 280, "from": true },
+        { "nl": "Novuma",           "en": "Novuma",          "price": 450, "from": true },
+        { "nl": "Karisma",          "en": "Karisma",         "price": 280 },
+        { "nl": "Sunekos",          "en": "Sunekos",         "price": 280, "from": true },
+        { "nl": "Exosomen",         "en": "Exosomes",        "price": 250 },
+        { "nl": "Aerolase Neo Elite", "en": "Aerolase Neo Elite", "price": 300, "from": true }
+      ]
+    }
+  ]
+}

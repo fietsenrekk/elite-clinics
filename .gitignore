@@ -1,0 +1,7 @@
+node_modules/
+.imgtmp/
+.ogtmp/
+docs/lh-*.json
+docs/audit.json
+*.log
+.github/workflows/

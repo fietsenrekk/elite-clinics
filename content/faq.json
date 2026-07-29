@@ -1,0 +1,134 @@
+[
+  {
+    "id": "eerste-afspraak",
+    "nl": {
+      "q": "Wat gebeurt er tijdens een eerste afspraak?",
+      "a": "Een eerste afspraak is een consultatie. Dr. Villanueva neemt uw medische voorgeschiedenis en medicatie door, beoordeelt uw huid en gezicht, en bespreekt met u wat u wilt bereiken. Daarna volgt een voorstel met de prijs erbij. Of er diezelfde dag ook behandeld wordt, hangt af van wat er is besproken en van uw eigen beslissing."
+    },
+    "en": {
+      "q": "What happens at a first appointment?",
+      "a": "A first appointment is a consultation. Dr. Villanueva goes through your medical history and medication, assesses your skin and face, and discusses what you want to achieve. A proposal follows, with the price attached. Whether a treatment also takes place that same day depends on what was discussed and on your own decision."
+    }
+  },
+  {
+    "id": "wie-behandelt",
+    "nl": {
+      "q": "Wie voert de behandeling uit?",
+      "a": "Dr. Jhossy Villanueva, altijd. Zij doet de consultatie, de behandeling en de nazorg. Elite Clinics is een praktijk met één arts; er zijn geen andere behandelaars."
+    },
+    "en": {
+      "q": "Who carries out the treatment?",
+      "a": "Dr. Jhossy Villanueva, always. She does the consultation, the treatment and the aftercare. Elite Clinics is a single-doctor practice; there are no other practitioners."
+    }
+  },
+  {
+    "id": "meebrengen",
+    "nl": {
+      "q": "Wat breng ik mee?",
+      "a": "Een identiteitsbewijs en een overzicht van de medicatie die u neemt, inclusief supplementen en bloedverdunners. Heeft u eerder een esthetische behandeling gehad — waar dan ook — breng dan mee wat u erover weet: welk product, welke hoeveelheid en wanneer. Dat is belangrijker dan het lijkt."
+    },
+    "en": {
+      "q": "What should I bring?",
+      "a": "Photo ID and a list of the medication you take, including supplements and blood thinners. If you have had an aesthetic treatment before — anywhere — bring whatever you know about it: which product, how much and when. That matters more than it may seem."
+    }
+  },
+  {
+    "id": "hersteltijd",
+    "nl": {
+      "q": "Hoeveel hersteltijd moet ik inplannen?",
+      "a": "Dat verschilt per behandeling. Botox en de Aerolase-laser vragen geen hersteltijd: u kunt meteen verder met uw dag. Bij fillers is lichte zwelling of een blauwe plek in de eerste dagen normaal. Op elke behandelpagina staat wat u in dat specifieke geval mag verwachten."
+    },
+    "en": {
+      "q": "How much downtime should I plan for?",
+      "a": "It differs per treatment. Botox and the Aerolase laser require no downtime: you can carry on with your day immediately. With fillers, mild swelling or a bruise in the first few days is normal. Each treatment page states what to expect in that particular case."
+    }
+  },
+  {
+    "id": "doet-het-pijn",
+    "nl": {
+      "q": "Doet het pijn?",
+      "a": "De meeste injecties worden als goed te verdragen ervaren; de naalden zijn fijn en de behandeling is kort. Voor gevoeliger gebieden, zoals de lippen, wordt vooraf een verdovende crème aangebracht. Als u opziet tegen naalden, zeg dat dan bij het begin van de afspraak — daar wordt rekening mee gehouden."
+    },
+    "en": {
+      "q": "Does it hurt?",
+      "a": "Most injections are experienced as very tolerable; the needles are fine and the treatment is short. For more sensitive areas, such as the lips, a numbing cream is applied beforehand. If you are anxious about needles, say so at the start of the appointment — it will be taken into account."
+    }
+  },
+  {
+    "id": "hoe-snel-resultaat",
+    "nl": {
+      "q": "Hoe snel zie ik resultaat?",
+      "a": "Fillers geven een direct zichtbaar resultaat, dat na het wegtrekken van de zwelling zijn definitieve vorm krijgt. Botox begint te werken na drie tot zeven dagen en is volledig na ongeveer twee weken. Collageenstimulerende behandelingen zoals Sculptra bouwen op over weken tot maanden."
+    },
+    "en": {
+      "q": "How soon will I see a result?",
+      "a": "Fillers give an immediately visible result, which settles into its final form once the swelling has gone. Botox starts working after three to seven days and is complete after roughly two weeks. Collagen-stimulating treatments such as Sculptra build up over weeks to months."
+    }
+  },
+  {
+    "id": "natuurlijk",
+    "nl": {
+      "q": "Ik wil niet dat het opvalt. Kan dat?",
+      "a": "Dat is het uitgangspunt. Er wordt gewerkt met de kleinst mogelijke hoeveelheid die het gewenste effect geeft, en bij twijfel wordt er minder gezet in plaats van meer — bijwerken kan altijd, terugdraaien is lastiger. Als uw verwachting niet realistisch is, hoort u dat tijdens de consultatie."
+    },
+    "en": {
+      "q": "I don't want it to be noticeable. Is that possible?",
+      "a": "That is the starting point. The smallest amount that achieves the desired effect is used, and where there is doubt, less is placed rather than more — adding later is always possible, reversing is harder. If your expectation is not realistic, you will hear that at the consultation."
+    }
+  },
+  {
+    "id": "prijs-definitief",
+    "nl": {
+      "q": "Is de prijs op de tarievenpagina de prijs die ik betaal?",
+      "a": "De tarieven zijn per behandeling en, waar dat zo staat aangegeven, vanafprijzen. Wat u uiteindelijk betaalt hangt af van hoeveel product er nodig is of hoeveel zones er behandeld worden. U hoort het exacte bedrag tijdens de consultatie, vóór er iets gebeurt."
+    },
+    "en": {
+      "q": "Is the price on the prices page the price I pay?",
+      "a": "The rates are per treatment and, where marked as such, starting prices. What you ultimately pay depends on how much product is needed or how many areas are treated. You are told the exact amount at the consultation, before anything happens."
+    }
+  },
+  {
+    "id": "terugbetaling",
+    "nl": {
+      "q": "Wordt dit terugbetaald door mijn mutualiteit?",
+      "a": "Esthetische behandelingen worden in de regel niet terugbetaald. Voor behandelingen met een medische indicatie — bijvoorbeeld bij overmatig zweten of migraine — kan dat anders liggen. Vraag het na bij uw mutualiteit; Dr. Villanueva kan u zeggen welke informatie u daarvoor nodig heeft."
+    },
+    "en": {
+      "q": "Will my health insurer reimburse this?",
+      "a": "Aesthetic treatments are generally not reimbursed. For treatments with a medical indication — excessive sweating or migraine, for example — that may be different. Check with your insurer; Dr. Villanueva can tell you what information you will need for that."
+    }
+  },
+  {
+    "id": "zwanger",
+    "nl": {
+      "q": "Kan ik behandeld worden tijdens zwangerschap of borstvoeding?",
+      "a": "Injecteerbare esthetische behandelingen worden tijdens zwangerschap en borstvoeding niet uitgevoerd. Meld het altijd als u zwanger bent, dat mogelijk bent, of borstvoeding geeft — ook als de afspraak al vaststaat."
+    },
+    "en": {
+      "q": "Can I be treated during pregnancy or while breastfeeding?",
+      "a": "Injectable aesthetic treatments are not carried out during pregnancy or breastfeeding. Always mention it if you are pregnant, may be, or are breastfeeding — even if the appointment is already booked."
+    }
+  },
+  {
+    "id": "afzeggen",
+    "nl": {
+      "q": "Hoe verzet of annuleer ik een afspraak?",
+      "a": "Via de bevestigingsmail van de online agenda, of door te bellen naar +32 472 24 26 88. Laat het zo vroeg mogelijk weten: er is één behandelkamer, dus een vrijgekomen moment kan aan iemand anders worden gegeven."
+    },
+    "en": {
+      "q": "How do I move or cancel an appointment?",
+      "a": "Through the confirmation email from the online scheduler, or by calling +32 472 24 26 88. Let us know as early as you can: there is one treatment room, so a freed-up slot can go to someone else."
+    }
+  },
+  {
+    "id": "leeftijd",
+    "nl": {
+      "q": "Is er een minimumleeftijd?",
+      "a": "U moet meerderjarig zijn. Bij jongere volwassenen wordt bovendien kritisch gekeken of een behandeling op dat moment wel de juiste stap is; bij twijfel wordt er niet behandeld."
+    },
+    "en": {
+      "q": "Is there a minimum age?",
+      "a": "You must be of legal age. With younger adults there is, in addition, a critical look at whether a treatment is the right step at that moment; where there is doubt, no treatment takes place."
+    }
+  }
+]

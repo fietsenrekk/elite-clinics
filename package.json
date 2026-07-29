@@ -1,0 +1,23 @@
+{
+  "name": "elite-clinics",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static front end for Elite Clinics — Dr. Jhossy Villanueva, Antwerpen",
+  "scripts": {
+    "build": "node partials/gen.mjs",
+    "build:pages": "cross-env-none node partials/gen.mjs",
+    "images": "node tools/images.mjs",
+    "fonts": "node tools/fonts.mjs",
+    "og": "node tools/og.mjs",
+    "serve": "node tools/serve.mjs 4213",
+    "shots": "node tools/shots.mjs --all",
+    "audit": "node tools/audit.mjs",
+    "lighthouse": "lighthouse http://localhost:4213/ --preset=desktop --quiet --chrome-flags=\"--headless\""
+  },
+  "devDependencies": {
+    "axe-core": "^4.10.2",
+    "lighthouse": "^12.8.2",
+    "puppeteer-core": "^24.10.0"
+  }
+}

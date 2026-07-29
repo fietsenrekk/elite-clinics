@@ -1,0 +1,641 @@
+[
+  {
+    "id": "botox",
+    "slug": { "nl": "botox", "en": "botox" },
+    "order": 1,
+    "group": "botox",
+    "signoff": false,
+    "confidence": "client-copy",
+    "image": null,
+    "priceFrom": 140,
+    "facts": {
+      "nl": { "duration": "10–15 minuten", "downtime": "Geen", "result": "3 tot 4 maanden" },
+      "en": { "duration": "10–15 minutes", "downtime": "None", "result": "3 to 4 months" }
+    },
+    "nl": {
+      "name": "Botox",
+      "eyebrow": "Rimpelbehandeling",
+      "lede": "Botox verzacht fijne lijntjes en rimpels op drie gebieden van het gezicht: kraaienpootjes, voorhoofdslijnen en fronslijnen.",
+      "body": [
+        "De behandeling bestaat uit een reeks kleine injecties in de spieren die de lijn veroorzaken. Ze is minimaal invasief en duurt doorgaans tien tot vijftien minuten. U kunt daarna meteen verder met uw dag.",
+        "De dosering wordt per zone bepaald, in overleg met u. Het uitgangspunt is een resultaat dat rustig oogt en beweging behoudt — geen strak of afwezig gezicht.",
+        "Het effect wordt zichtbaar na drie tot zeven dagen en is volledig na ongeveer twee weken. Hoe lang het aanhoudt verschilt per persoon; drie tot vier maanden is gebruikelijk."
+      ],
+      "bullets": [
+        "Kraaienpootjes — de lijntjes naast de ooghoeken",
+        "Voorhoofdslijnen — de horizontale lijnen boven de wenkbrauwen",
+        "Fronslijnen — de verticale lijnen tussen de wenkbrauwen (glabella)"
+      ],
+      "meta": {
+        "title": "Botox in Antwerpen — Elite Clinics",
+        "description": "Botox bij Elite Clinics in Antwerpen: kraaienpootjes, voorhoofdslijnen en fronslijnen. 10–15 minuten, geen hersteltijd. Vanaf €140 per zone."
+      }
+    },
+    "en": {
+      "name": "Botox",
+      "eyebrow": "Wrinkle treatment",
+      "lede": "Botox softens fine lines and wrinkles in three areas of the face: crow's feet, forehead lines and frown lines.",
+      "body": [
+        "The treatment consists of a series of small injections into the muscles that create the line. It is minimally invasive and usually takes ten to fifteen minutes. You can carry on with your day straight afterwards.",
+        "Dosing is decided per area, together with you. The aim is a result that reads as calm and keeps its movement — not a fixed or absent face.",
+        "The effect becomes visible after three to seven days and is complete after roughly two weeks. How long it lasts differs from person to person; three to four months is typical."
+      ],
+      "bullets": [
+        "Crow's feet — the lines beside the outer corners of the eyes",
+        "Forehead lines — the horizontal lines above the brows",
+        "Frown lines — the vertical lines between the brows (glabella)"
+      ],
+      "meta": {
+        "title": "Botox in Antwerp — Elite Clinics",
+        "description": "Botox at Elite Clinics in Antwerp: crow's feet, forehead lines and frown lines. 10–15 minutes, no downtime. From €140 per area."
+      }
+    }
+  },
+
+  {
+    "id": "fillers",
+    "slug": { "nl": "fillers", "en": "fillers" },
+    "order": 2,
+    "group": "fillers",
+    "signoff": false,
+    "confidence": "client-copy",
+    "image": "detail-lip",
+    "priceFrom": 200,
+    "facts": {
+      "nl": { "duration": "20–40 minuten", "downtime": "Kort — lichte zwelling", "result": "Afhankelijk van product en gebied" },
+      "en": { "duration": "20–40 minutes", "downtime": "Short — mild swelling", "result": "Depends on product and area" }
+    },
+    "nl": {
+      "name": "Fillers",
+      "eyebrow": "Volume en contour",
+      "lede": "Een niet-chirurgische behandeling om volume te herstellen, fijne lijntjes te verzachten en contouren te definiëren.",
+      "body": [
+        "Fillers worden op maat gekozen: het product, de hoeveelheid en de plaats hangen af van uw gezicht en van wat u wilt bereiken. Dat wordt tijdens de consultatie samen bepaald, vóór er iets wordt geïnjecteerd.",
+        "Behandelde gebieden zijn onder meer de lippen, de wangen, de kaaklijn en de neus-lipplooien. Lichte zwelling of een blauwe plek in de eerste dagen is normaal.",
+        "Hyaluronzuurfillers zijn oplosbaar. Als het resultaat niet is wat u voor ogen had, kan het worden gecorrigeerd."
+      ],
+      "bullets": [
+        "Lippen — vorm, definitie of subtiel volume",
+        "Gezichtscontour — wangen, kaaklijn, kin",
+        "Neus-lipplooien en marionetlijnen"
+      ],
+      "meta": {
+        "title": "Fillers in Antwerpen — Elite Clinics",
+        "description": "Hyaluronzuurfillers bij Elite Clinics in Antwerpen: lippen, gezichtscontour en fijne lijntjes. Lipfiller vanaf €200."
+      }
+    },
+    "en": {
+      "name": "Fillers",
+      "eyebrow": "Volume and contour",
+      "lede": "A non-surgical treatment to restore volume, soften fine lines and define contours.",
+      "body": [
+        "Fillers are chosen individually: the product, the quantity and the placement depend on your face and on what you want to achieve. That is decided together during the consultation, before anything is injected.",
+        "Treated areas include the lips, cheeks, jawline and nasolabial folds. Mild swelling or a bruise in the first few days is normal.",
+        "Hyaluronic acid fillers are dissolvable. If the result is not what you had in mind, it can be corrected."
+      ],
+      "bullets": [
+        "Lips — shape, definition or subtle volume",
+        "Facial contour — cheeks, jawline, chin",
+        "Nasolabial folds and marionette lines"
+      ],
+      "meta": {
+        "title": "Fillers in Antwerp — Elite Clinics",
+        "description": "Hyaluronic acid fillers at Elite Clinics in Antwerp: lips, facial contour and fine lines. Lip filler from €200."
+      }
+    }
+  },
+
+  {
+    "id": "skinboosters",
+    "slug": { "nl": "skinboosters", "en": "skinboosters" },
+    "order": 3,
+    "group": "skin",
+    "signoff": false,
+    "confidence": "client-copy",
+    "image": null,
+    "priceFrom": 280,
+    "facts": {
+      "nl": { "duration": "30 minuten", "downtime": "Minimaal", "result": "Kuur van meerdere sessies" },
+      "en": { "duration": "30 minutes", "downtime": "Minimal", "result": "A course of several sessions" }
+    },
+    "nl": {
+      "name": "Skinboosters",
+      "eyebrow": "Hydratatie",
+      "lede": "Hyaluronzuur dat in de huid zelf wordt gebracht om het vochtgehalte te verbeteren, in plaats van volume toe te voegen.",
+      "body": [
+        "Skinboosters zijn bedoeld voor de kwaliteit van de huid, niet voor de vorm van het gezicht. Ze worden oppervlakkig geïnjecteerd en verbeteren hydratatie, elasticiteit en textuur.",
+        "De behandeling is geschikt voor alle huidtypes en kan worden toegepast op het gezicht, de hals, het decolleté en de handen.",
+        "Skinboosters werken in kuurvorm. Het aantal sessies en het interval bespreken we tijdens de consultatie."
+      ],
+      "bullets": [
+        "Gezicht, hals, decolleté en handen",
+        "Geschikt voor alle huidtypes",
+        "Werkt op huidkwaliteit, niet op volume"
+      ],
+      "meta": {
+        "title": "Skinboosters in Antwerpen — Elite Clinics",
+        "description": "Skinboosters bij Elite Clinics in Antwerpen: hyaluronzuur voor hydratatie en huidkwaliteit. Gezicht, hals, decolleté en handen."
+      }
+    },
+    "en": {
+      "name": "Skinboosters",
+      "eyebrow": "Hydration",
+      "lede": "Hyaluronic acid delivered into the skin itself to improve its moisture level, rather than to add volume.",
+      "body": [
+        "Skinboosters address the quality of the skin, not the shape of the face. They are injected superficially and improve hydration, elasticity and texture.",
+        "The treatment is suitable for all skin types and can be applied to the face, neck, décolleté and hands.",
+        "Skinboosters work as a course. The number of sessions and the interval between them are discussed at your consultation."
+      ],
+      "bullets": [
+        "Face, neck, décolleté and hands",
+        "Suitable for all skin types",
+        "Works on skin quality, not on volume"
+      ],
+      "meta": {
+        "title": "Skinboosters in Antwerp — Elite Clinics",
+        "description": "Skinboosters at Elite Clinics in Antwerp: hyaluronic acid for hydration and skin quality. Face, neck, décolleté and hands."
+      }
+    }
+  },
+
+  {
+    "id": "aerolase",
+    "slug": { "nl": "aerolase-neo-elite", "en": "aerolase-neo-elite" },
+    "order": 4,
+    "group": "skin",
+    "signoff": false,
+    "confidence": "client-copy",
+    "image": "consult",
+    "priceFrom": 300,
+    "facts": {
+      "nl": { "duration": "20–30 minuten", "downtime": "Geen", "result": "Opbouwend over meerdere sessies" },
+      "en": { "duration": "20–30 minutes", "downtime": "None", "result": "Builds over several sessions" }
+    },
+    "nl": {
+      "name": "Aerolase Neo Elite",
+      "eyebrow": "Medische laser",
+      "lede": "Een medische laser die de huid behandelt zonder het huidoppervlak te beschadigen — veilig voor alle huidtypes, ook de gevoelige en donkere huid.",
+      "body": [
+        "De Aerolase Neo Elite werkt met zeer korte pulsen. Daardoor kan de laser diep in de huid werken zonder de bovenlaag te beschadigen, en zonder de verkleuring die bij donkere huidtypes een risico kan zijn bij andere lasers.",
+        "De behandeling is contactloos, vraagt geen verdoving en geen hersteltijd. U kunt dezelfde dag verder met uw normale activiteiten.",
+        "Het effect bouwt op over meerdere sessies. Hoeveel er nodig zijn hangt af van de indicatie en wordt vooraf besproken."
+      ],
+      "bullets": [
+        "Acne en acnelittekens",
+        "Rosacea en aanhoudende roodheid",
+        "Pigmentatie en zonneschade",
+        "Fijne lijntjes en beginnende huidveroudering",
+        "Huidkwaliteit en structuur"
+      ],
+      "meta": {
+        "title": "Aerolase Neo Elite laser in Antwerpen — Elite Clinics",
+        "description": "Aerolase Neo Elite bij Elite Clinics in Antwerpen. Medische laser voor acne, rosacea en pigmentatie. Veilig voor alle huidtypes, geen hersteltijd."
+      }
+    },
+    "en": {
+      "name": "Aerolase Neo Elite",
+      "eyebrow": "Medical laser",
+      "lede": "A medical laser that treats the skin without damaging its surface — safe for all skin types, including sensitive and darker skin.",
+      "body": [
+        "The Aerolase Neo Elite works with very short pulses. This lets the laser act deep in the skin without damaging the top layer, and without the discolouration that can be a risk for darker skin types with other lasers.",
+        "The treatment is contactless, requires no anaesthetic and no downtime. You can continue with your normal activities the same day.",
+        "The effect builds over several sessions. How many are needed depends on the indication and is discussed beforehand."
+      ],
+      "bullets": [
+        "Acne and acne scarring",
+        "Rosacea and persistent redness",
+        "Pigmentation and sun damage",
+        "Fine lines and early skin ageing",
+        "Skin quality and texture"
+      ],
+      "meta": {
+        "title": "Aerolase Neo Elite laser in Antwerp — Elite Clinics",
+        "description": "Aerolase Neo Elite at Elite Clinics in Antwerp. Medical laser for acne, rosacea and pigmentation. Safe for all skin types, no downtime."
+      }
+    }
+  },
+
+  {
+    "id": "hybrid-fillers",
+    "slug": { "nl": "hybride-fillers", "en": "hybrid-fillers" },
+    "order": 5,
+    "group": "fillers",
+    "signoff": false,
+    "confidence": "client-copy",
+    "image": null,
+    "priceFrom": 500,
+    "facts": {
+      "nl": { "duration": "30–45 minuten", "downtime": "Kort", "result": "Opbouwend, in één sessie geplaatst" },
+      "en": { "duration": "30–45 minutes", "downtime": "Short", "result": "Builds gradually, placed in one session" }
+    },
+    "nl": {
+      "name": "Hybride fillers",
+      "eyebrow": "Twee werkingen",
+      "lede": "Radiesse en hyaluronzuur in één behandeling: het ene stimuleert collageen, het andere hydrateert en verzacht.",
+      "body": [
+        "Radiesse (calciumhydroxylapatiet) stimuleert de aanmaak van collageen en werkt op stevigheid en structuur. Hyaluronzuur werkt onmiddellijk en hydrateert. Gecombineerd geven ze een resultaat dat direct zichtbaar is en daarna verder opbouwt.",
+        "De combinatie wordt vooral gebruikt voor gezichtscontouren en voor de kwaliteit van de huid in dezelfde zone.",
+        "Of deze combinatie voor u geschikt is, hangt af van uw huid en uw doel. Dat beoordelen we tijdens de consultatie."
+      ],
+      "bullets": [
+        "Radiesse — collageenstimulatie, stevigheid",
+        "Hyaluronzuur — directe hydratatie",
+        "Beide in één sessie"
+      ],
+      "meta": {
+        "title": "Hybride fillers in Antwerpen — Elite Clinics",
+        "description": "Hybride fillers bij Elite Clinics in Antwerpen: Radiesse gecombineerd met hyaluronzuur voor contour en huidkwaliteit in één sessie."
+      }
+    },
+    "en": {
+      "name": "Hybrid fillers",
+      "eyebrow": "Two actions",
+      "lede": "Radiesse and hyaluronic acid in one treatment: one stimulates collagen, the other hydrates and softens.",
+      "body": [
+        "Radiesse (calcium hydroxylapatite) stimulates collagen production and works on firmness and structure. Hyaluronic acid acts immediately and hydrates. Combined, they give a result that is visible straight away and continues to build afterwards.",
+        "The combination is used mainly for facial contour and for the quality of the skin in the same area.",
+        "Whether this combination suits you depends on your skin and your goal. We assess that during the consultation."
+      ],
+      "bullets": [
+        "Radiesse — collagen stimulation, firmness",
+        "Hyaluronic acid — immediate hydration",
+        "Both in a single session"
+      ],
+      "meta": {
+        "title": "Hybrid fillers in Antwerp — Elite Clinics",
+        "description": "Hybrid fillers at Elite Clinics in Antwerp: Radiesse combined with hyaluronic acid for contour and skin quality in one session."
+      }
+    }
+  },
+
+  {
+    "id": "prp",
+    "slug": { "nl": "prp", "en": "prp" },
+    "order": 6,
+    "group": "regenerative",
+    "signoff": false,
+    "confidence": "client-copy",
+    "image": null,
+    "priceFrom": 250,
+    "facts": {
+      "nl": { "duration": "45–60 minuten", "downtime": "Weinig tot geen", "result": "Kuur van meerdere sessies" },
+      "en": { "duration": "45–60 minutes", "downtime": "Little to none", "result": "A course of several sessions" }
+    },
+    "nl": {
+      "name": "PRP",
+      "eyebrow": "Eigen bloedplaatjes",
+      "lede": "Platelet-rich plasma: uw eigen bloedplaatjes worden gescheiden en teruggebracht in de huid.",
+      "body": [
+        "Er wordt een kleine hoeveelheid bloed afgenomen. Dat wordt gecentrifugeerd, waarbij het plasma met een hoge concentratie bloedplaatjes wordt afgescheiden. Dat plasma wordt daarna in de huid gebracht.",
+        "Omdat er met uw eigen bloed wordt gewerkt, is er geen lichaamsvreemd materiaal in het spel. De behandeling is minimaal invasief en vraagt weinig tot geen hersteltijd.",
+        "PRP wordt in kuurvorm gegeven. Het aantal sessies bespreken we vooraf."
+      ],
+      "bullets": [
+        "Werkt met uw eigen bloed",
+        "Minimaal invasief",
+        "Meestal in kuurvorm"
+      ],
+      "meta": {
+        "title": "PRP-behandeling in Antwerpen — Elite Clinics",
+        "description": "PRP bij Elite Clinics in Antwerpen: behandeling met uw eigen bloedplaatjes voor huidkwaliteit en collageen. €250 per sessie."
+      }
+    },
+    "en": {
+      "name": "PRP",
+      "eyebrow": "Your own platelets",
+      "lede": "Platelet-rich plasma: your own platelets are separated out and returned into the skin.",
+      "body": [
+        "A small amount of blood is drawn. It is centrifuged, which separates out the plasma with a high concentration of platelets. That plasma is then delivered into the skin.",
+        "Because the treatment works with your own blood, no foreign material is involved. It is minimally invasive and requires little to no downtime.",
+        "PRP is given as a course. The number of sessions is agreed beforehand."
+      ],
+      "bullets": [
+        "Uses your own blood",
+        "Minimally invasive",
+        "Usually given as a course"
+      ],
+      "meta": {
+        "title": "PRP treatment in Antwerp — Elite Clinics",
+        "description": "PRP at Elite Clinics in Antwerp: treatment using your own platelets for skin quality and collagen. €250 per session."
+      }
+    }
+  },
+
+  {
+    "id": "sculptra",
+    "slug": { "nl": "sculptra", "en": "sculptra" },
+    "order": 7,
+    "group": "regenerative",
+    "signoff": true,
+    "confidence": "written-by-studio",
+    "image": null,
+    "priceFrom": 550,
+    "facts": {
+      "nl": { "duration": "30–45 minuten", "downtime": "Kort", "result": "Opbouwend over enkele maanden" },
+      "en": { "duration": "30–45 minutes", "downtime": "Short", "result": "Builds over several months" }
+    },
+    "nl": {
+      "name": "Sculptra",
+      "eyebrow": "Collageenstimulatie",
+      "lede": "Een injecteerbare collageenstimulator op basis van poly-L-melkzuur, die niet direct vult maar de huid geleidelijk laat opbouwen.",
+      "body": [
+        "Sculptra voegt geen volume toe op het moment van injecteren. Het product zet de huid aan tot het aanmaken van eigen collageen, waardoor het resultaat zich over weken tot maanden ontwikkelt.",
+        "Dat maakt de behandeling geschikt voor wie een geleidelijke verandering wil in plaats van een direct zichtbaar verschil. Er zijn meestal meerdere sessies nodig, met een interval van enkele weken.",
+        "Of Sculptra geschikt is voor uw huid en uw doel wordt tijdens de consultatie beoordeeld."
+      ],
+      "bullets": [
+        "Poly-L-melkzuur (PLLA)",
+        "Resultaat bouwt geleidelijk op",
+        "Meestal meerdere sessies"
+      ],
+      "meta": {
+        "title": "Sculptra in Antwerpen — Elite Clinics",
+        "description": "Sculptra bij Elite Clinics in Antwerpen: collageenstimulator op basis van poly-L-melkzuur, met een geleidelijk opbouwend resultaat. €550."
+      }
+    },
+    "en": {
+      "name": "Sculptra",
+      "eyebrow": "Collagen stimulation",
+      "lede": "An injectable collagen stimulator based on poly-L-lactic acid, which does not fill directly but lets the skin build up gradually.",
+      "body": [
+        "Sculptra does not add volume at the moment of injection. The product prompts the skin to produce its own collagen, so the result develops over weeks to months.",
+        "That makes it suited to anyone who wants a gradual change rather than an immediately visible difference. Several sessions are usually needed, spaced a few weeks apart.",
+        "Whether Sculptra suits your skin and your goal is assessed during the consultation."
+      ],
+      "bullets": [
+        "Poly-L-lactic acid (PLLA)",
+        "The result builds gradually",
+        "Usually several sessions"
+      ],
+      "meta": {
+        "title": "Sculptra in Antwerp — Elite Clinics",
+        "description": "Sculptra at Elite Clinics in Antwerp: a poly-L-lactic acid collagen stimulator with a gradually building result. €550."
+      }
+    }
+  },
+
+  {
+    "id": "biostimulatie",
+    "slug": { "nl": "biostimulatie", "en": "biostimulation" },
+    "order": 8,
+    "group": "regenerative",
+    "signoff": true,
+    "confidence": "written-by-studio",
+    "image": null,
+    "priceFrom": 280,
+    "facts": {
+      "nl": { "duration": "30 minuten", "downtime": "Kort", "result": "Opbouwend" },
+      "en": { "duration": "30 minutes", "downtime": "Short", "result": "Builds gradually" }
+    },
+    "nl": {
+      "name": "Biostimulatie",
+      "eyebrow": "Verzamelnaam",
+      "lede": "De verzamelnaam voor injecteerbare behandelingen die de huid aanzetten tot het aanmaken van eigen collageen, in plaats van volume toe te voegen.",
+      "body": [
+        "Waar een klassieke filler onmiddellijk vult, werkt een biostimulator via de huid zelf. Het resultaat ontwikkelt zich geleidelijk en oogt daardoor doorgaans subtieler.",
+        "Onder deze noemer vallen verschillende producten. Welke voor u het meest geschikt is, hangt af van uw huid, uw leeftijd en wat u wilt bereiken.",
+        "Tijdens de consultatie bespreken we welk product in uw situatie zinvol is, en wat u er realistisch van mag verwachten."
+      ],
+      "bullets": [
+        "Stimuleert eigen collageen",
+        "Geleidelijk in plaats van direct",
+        "Productkeuze in overleg"
+      ],
+      "meta": {
+        "title": "Biostimulatie in Antwerpen — Elite Clinics",
+        "description": "Biostimulatie bij Elite Clinics in Antwerpen: injecteerbare behandelingen die de eigen collageenaanmaak stimuleren. Vanaf €280."
+      }
+    },
+    "en": {
+      "name": "Biostimulation",
+      "eyebrow": "An umbrella term",
+      "lede": "The umbrella term for injectable treatments that prompt the skin to produce its own collagen, rather than adding volume.",
+      "body": [
+        "Where a classic filler fills immediately, a biostimulator works through the skin itself. The result develops gradually and therefore usually reads as more subtle.",
+        "Several different products fall under this heading. Which one suits you best depends on your skin, your age and what you want to achieve.",
+        "During the consultation we discuss which product makes sense in your situation, and what you can realistically expect from it."
+      ],
+      "bullets": [
+        "Stimulates your own collagen",
+        "Gradual rather than immediate",
+        "Product chosen together"
+      ],
+      "meta": {
+        "title": "Biostimulation in Antwerp — Elite Clinics",
+        "description": "Biostimulation at Elite Clinics in Antwerp: injectable treatments that stimulate your own collagen production. From €280."
+      }
+    }
+  },
+
+  {
+    "id": "novuma",
+    "slug": { "nl": "novuma", "en": "novuma" },
+    "order": 9,
+    "group": "regenerative",
+    "signoff": true,
+    "confidence": "unverified-needs-client-input",
+    "image": null,
+    "priceFrom": 450,
+    "facts": {
+      "nl": { "duration": "In overleg", "downtime": "In overleg", "result": "In overleg" },
+      "en": { "duration": "Discussed", "downtime": "Discussed", "result": "Discussed" }
+    },
+    "nl": {
+      "name": "Novuma",
+      "eyebrow": "Op consultatie",
+      "lede": "Novuma is een van de injecteerbare behandelingen die Dr. Villanueva aanbiedt. Wat de behandeling voor u kan betekenen, wordt tijdens de consultatie besproken.",
+      "body": [
+        "Deze behandeling wordt niet standaard voorgesteld. Ze komt aan bod wanneer ze past bij uw huid en bij wat u wilt bereiken.",
+        "Tijdens de consultatie legt Dr. Villanueva uit wat de behandeling inhoudt, wat u ervan mag verwachten, hoeveel sessies er nodig zijn en wat de totale kost wordt.",
+        "Heeft u er vooraf vragen over, bel of mail dan gerust. U krijgt antwoord van de arts zelf."
+      ],
+      "bullets": [
+        "Wordt individueel beoordeeld",
+        "Uitleg en prijs vooraf",
+        "Vragen kunnen vooraf, telefonisch of per e-mail"
+      ],
+      "meta": {
+        "title": "Novuma in Antwerpen — Elite Clinics",
+        "description": "Novuma bij Elite Clinics in Antwerpen. Injecteerbare behandeling, individueel beoordeeld tijdens de consultatie. Vanaf €450."
+      }
+    },
+    "en": {
+      "name": "Novuma",
+      "eyebrow": "On consultation",
+      "lede": "Novuma is one of the injectable treatments Dr. Villanueva offers. What it can do for you is discussed at your consultation.",
+      "body": [
+        "This treatment is not proposed as standard. It comes up when it fits your skin and what you want to achieve.",
+        "During the consultation Dr. Villanueva explains what the treatment involves, what you may expect from it, how many sessions are needed and what the total cost will be.",
+        "If you have questions beforehand, call or email. You will hear back from the doctor herself."
+      ],
+      "bullets": [
+        "Assessed individually",
+        "Explanation and price given beforehand",
+        "Questions welcome by phone or email"
+      ],
+      "meta": {
+        "title": "Novuma in Antwerp — Elite Clinics",
+        "description": "Novuma at Elite Clinics in Antwerp. An injectable treatment, assessed individually at consultation. From €450."
+      }
+    }
+  },
+
+  {
+    "id": "karisma",
+    "slug": { "nl": "karisma", "en": "karisma" },
+    "order": 10,
+    "group": "fillers",
+    "signoff": true,
+    "confidence": "low-needs-client-input",
+    "image": null,
+    "priceFrom": 280,
+    "facts": {
+      "nl": { "duration": "20–30 minuten", "downtime": "Kort", "result": "In overleg" },
+      "en": { "duration": "20–30 minutes", "downtime": "Short", "result": "Discussed" }
+    },
+    "nl": {
+      "name": "Karisma",
+      "eyebrow": "Huidkwaliteit",
+      "lede": "Een injecteerbare behandeling op basis van hyaluronzuur, gericht op de kwaliteit en stevigheid van de huid.",
+      "body": [
+        "Anders dan een filler die vorm geeft, is deze behandeling gericht op hoe de huid zelf aanvoelt en oogt: stevigheid, textuur en soepelheid.",
+        "De behandeling wordt oppervlakkig geplaatst en is bedoeld voor wie geen verandering van gezichtsvorm zoekt.",
+        "Of dit product past bij uw huid, bespreekt Dr. Villanueva met u tijdens de consultatie."
+      ],
+      "bullets": [
+        "Op basis van hyaluronzuur",
+        "Gericht op huidkwaliteit, niet op vorm",
+        "Geschiktheid wordt individueel beoordeeld"
+      ],
+      "meta": {
+        "title": "Karisma in Antwerpen — Elite Clinics",
+        "description": "Karisma bij Elite Clinics in Antwerpen: injecteerbare behandeling op basis van hyaluronzuur, gericht op huidkwaliteit. €280."
+      }
+    },
+    "en": {
+      "name": "Karisma",
+      "eyebrow": "Skin quality",
+      "lede": "An injectable hyaluronic acid treatment aimed at the quality and firmness of the skin.",
+      "body": [
+        "Unlike a filler that gives shape, this treatment addresses how the skin itself feels and looks: firmness, texture and suppleness.",
+        "It is placed superficially and is intended for anyone who is not looking to change the shape of the face.",
+        "Whether this product suits your skin is something Dr. Villanueva discusses with you at the consultation."
+      ],
+      "bullets": [
+        "Hyaluronic acid based",
+        "Aimed at skin quality, not shape",
+        "Suitability assessed individually"
+      ],
+      "meta": {
+        "title": "Karisma in Antwerp — Elite Clinics",
+        "description": "Karisma at Elite Clinics in Antwerp: an injectable hyaluronic acid treatment aimed at skin quality. €280."
+      }
+    }
+  },
+
+  {
+    "id": "sunekos",
+    "slug": { "nl": "sunekos", "en": "sunekos" },
+    "order": 11,
+    "group": "skin",
+    "signoff": true,
+    "confidence": "written-by-studio",
+    "image": null,
+    "priceFrom": 280,
+    "facts": {
+      "nl": { "duration": "20–30 minuten", "downtime": "Minimaal", "result": "Kuur van meerdere sessies" },
+      "en": { "duration": "20–30 minutes", "downtime": "Minimal", "result": "A course of several sessions" }
+    },
+    "nl": {
+      "name": "Sunekos",
+      "eyebrow": "Huidherstel",
+      "lede": "Een injecteerbare combinatie van hyaluronzuur en aminozuren, gericht op het herstel van de huid rond de ogen en op dunne of vermoeide huid.",
+      "body": [
+        "De combinatie is bedoeld om de huid te ondersteunen bij het aanmaken van haar eigen structuurmateriaal, in plaats van er volume aan toe te voegen.",
+        "Sunekos wordt vaak gebruikt in gebieden waar de huid dun is en een klassieke filler minder geschikt is — bijvoorbeeld rond de ogen.",
+        "De behandeling wordt in kuurvorm gegeven, met een interval van een tot enkele weken. Het aantal sessies wordt vooraf besproken."
+      ],
+      "bullets": [
+        "Hyaluronzuur en aminozuren",
+        "Ook geschikt voor de dunne huid rond de ogen",
+        "In kuurvorm"
+      ],
+      "meta": {
+        "title": "Sunekos in Antwerpen — Elite Clinics",
+        "description": "Sunekos bij Elite Clinics in Antwerpen: hyaluronzuur met aminozuren voor huidherstel, ook rond de ogen. Vanaf €280."
+      }
+    },
+    "en": {
+      "name": "Sunekos",
+      "eyebrow": "Skin repair",
+      "lede": "An injectable combination of hyaluronic acid and amino acids, aimed at repairing the skin around the eyes and thin or tired skin.",
+      "body": [
+        "The combination is intended to support the skin in producing its own structural material, rather than adding volume to it.",
+        "Sunekos is often used in areas where the skin is thin and a classic filler is less suitable — around the eyes, for instance.",
+        "The treatment is given as a course, spaced one to a few weeks apart. The number of sessions is agreed beforehand."
+      ],
+      "bullets": [
+        "Hyaluronic acid and amino acids",
+        "Also suited to the thin skin around the eyes",
+        "Given as a course"
+      ],
+      "meta": {
+        "title": "Sunekos in Antwerp — Elite Clinics",
+        "description": "Sunekos at Elite Clinics in Antwerp: hyaluronic acid with amino acids for skin repair, including around the eyes. From €280."
+      }
+    }
+  },
+
+  {
+    "id": "exosomes",
+    "slug": { "nl": "exosomen", "en": "exosomes" },
+    "order": 12,
+    "group": "regenerative",
+    "signoff": true,
+    "confidence": "low-regulatory-check-required",
+    "image": null,
+    "priceFrom": 250,
+    "facts": {
+      "nl": { "duration": "30 minuten", "downtime": "Minimaal", "result": "In overleg" },
+      "en": { "duration": "30 minutes", "downtime": "Minimal", "result": "Discussed" }
+    },
+    "nl": {
+      "name": "Exosomen",
+      "eyebrow": "Huidherstel",
+      "lede": "Een behandeling die wordt toegepast om de huid te ondersteunen, meestal in combinatie met of aansluitend op een andere behandeling.",
+      "body": [
+        "Exosomen worden in de esthetische geneeskunde gebruikt als ondersteuning van het huidherstel, doorgaans na een behandeling die de huid heeft geprikkeld.",
+        "Het is geen op zichzelf staande oplossing en wordt daarom altijd in de context van een breder behandelplan besproken.",
+        "Dr. Villanueva legt tijdens de consultatie uit wanneer zij deze behandeling zinvol acht en wanneer niet."
+      ],
+      "bullets": [
+        "Meestal in combinatie met een andere behandeling",
+        "Onderdeel van een breder plan",
+        "Uitleg en indicatie tijdens de consultatie"
+      ],
+      "meta": {
+        "title": "Exosomen in Antwerpen — Elite Clinics",
+        "description": "Exosomen bij Elite Clinics in Antwerpen: ondersteunende behandeling voor huidherstel, besproken binnen een breder behandelplan. €250."
+      }
+    },
+    "en": {
+      "name": "Exosomes",
+      "eyebrow": "Skin recovery",
+      "lede": "A treatment used to support the skin, usually in combination with — or following — another treatment.",
+      "body": [
+        "In aesthetic medicine, exosomes are used to support skin recovery, generally after a treatment that has stimulated the skin.",
+        "It is not a standalone solution, and is therefore always discussed in the context of a wider treatment plan.",
+        "During the consultation Dr. Villanueva explains when she considers this treatment worthwhile and when she does not."
+      ],
+      "bullets": [
+        "Usually combined with another treatment",
+        "Part of a wider plan",
+        "Explanation and indication at consultation"
+      ],
+      "meta": {
+        "title": "Exosomes in Antwerp — Elite Clinics",
+        "description": "Exosomes at Elite Clinics in Antwerp: a supporting treatment for skin recovery, discussed within a wider treatment plan. €250."
+      }
+    }
+  }
+]

@@ -1,0 +1,148 @@
+{
+  "business": {
+    "name": "Elite Clinics",
+    "legalName": "Elite Clinics",
+    "vat": "BE1017.319.370",
+    "doctor": {
+      "name": "Dr. Jhossy Villanueva",
+      "shortName": "Dr. Villanueva",
+      "title": { "nl": "Esthetisch arts", "en": "Aesthetic physician" },
+      "alumniOf": "Universidad Complutense de Madrid",
+      "nationality": "Venezuela"
+    },
+    "address": {
+      "street": "Anselmostraat 92",
+      "postal": "2018",
+      "city": "Antwerpen",
+      "region": "Antwerpen",
+      "country": "BE",
+      "countryName": { "nl": "België", "en": "Belgium" },
+      "lat": 51.20505,
+      "lon": 4.41236,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Anselmostraat+92%2C+2018+Antwerpen%2C+Belgi%C3%AB"
+    },
+    "email": "Eliteclinics@outlook.be",
+    "phone": "+32 472 24 26 88",
+    "phoneHref": "tel:+32472242688",
+    "whatsapp": "https://wa.me/32472242688",
+    "instagram": "https://www.instagram.com/eliteclinicsbe/",
+    "instagramHandle": "@eliteclinicsbe"
+  },
+
+  "booking": {
+    "url": "https://schedule.clinicminds.com/services?clinic=5de81d54-f447-11ef-9c75-0667c42d6c5b&l=nl-NL",
+    "origin": "https://schedule.clinicminds.com"
+  },
+
+  "hours": [
+    { "day": 0, "code": "Mo", "nl": "Maandag",   "en": "Monday",    "byAppointment": true },
+    { "day": 1, "code": "Tu", "nl": "Dinsdag",   "en": "Tuesday",   "byAppointment": true },
+    { "day": 2, "code": "We", "nl": "Woensdag",  "en": "Wednesday", "opens": "10:00", "closes": "18:00" },
+    { "day": 3, "code": "Th", "nl": "Donderdag", "en": "Thursday",  "byAppointment": true },
+    { "day": 4, "code": "Fr", "nl": "Vrijdag",   "en": "Friday",    "opens": "10:00", "closes": "18:00" },
+    { "day": 5, "code": "Sa", "nl": "Zaterdag",  "en": "Saturday",  "byAppointment": true },
+    { "day": 6, "code": "Su", "nl": "Zondag",    "en": "Sunday",    "closed": true }
+  ],
+
+  "routes": {
+    "home":        { "nl": "",                     "en": "" },
+    "treatments":  { "nl": "behandelingen",        "en": "treatments" },
+    "prices":      { "nl": "tarieven",             "en": "prices" },
+    "about":       { "nl": "over-mij",             "en": "about" },
+    "clinic":      { "nl": "de-kliniek",           "en": "the-clinic" },
+    "faq":         { "nl": "veelgestelde-vragen",  "en": "faq" },
+    "contact":     { "nl": "contact",              "en": "contact" }
+  },
+
+  "nav": {
+    "nl": [
+      { "key": "treatments", "label": "Behandelingen" },
+      { "key": "prices",     "label": "Tarieven" },
+      { "key": "about",      "label": "Over mij" },
+      { "key": "clinic",     "label": "De kliniek" },
+      { "key": "faq",        "label": "Vragen" },
+      { "key": "contact",    "label": "Contact" }
+    ],
+    "en": [
+      { "key": "treatments", "label": "Treatments" },
+      { "key": "prices",     "label": "Prices" },
+      { "key": "about",      "label": "About" },
+      { "key": "clinic",     "label": "The clinic" },
+      { "key": "faq",        "label": "Questions" },
+      { "key": "contact",    "label": "Contact" }
+    ]
+  },
+
+  "ui": {
+    "nl": {
+      "book": "Afspraak maken",
+      "bookLong": "Afspraak maken",
+      "bookHint": "Opent de online agenda",
+      "call": "Bel",
+      "whatsapp": "WhatsApp",
+      "email": "E-mail",
+      "menu": "Menu",
+      "close": "Sluiten",
+      "skip": "Naar de inhoud",
+      "hours": "Openingstijden",
+      "byAppointment": "Op afspraak",
+      "closed": "Gesloten",
+      "language": "Taal",
+      "dutch": "Nederlands",
+      "english": "English",
+      "allTreatments": "Alle behandelingen",
+      "readMore": "Lees verder",
+      "backToTreatments": "Terug naar behandelingen",
+      "from": "v.a.",
+      "duration": "Duur",
+      "downtime": "Hersteltijd",
+      "result": "Resultaat",
+      "priceLabel": "Vanafprijs",
+      "onThisPage": "Op deze pagina",
+      "findUs": "Waar u ons vindt",
+      "openMaps": "Open in Google Maps",
+      "footerNote": "Elke behandeling begint met een consultatie.",
+      "vatLabel": "BTW",
+      "copyright": "Alle rechten voorbehouden.",
+      "relatedTreatments": "Andere behandelingen",
+      "notFoundTitle": "Deze pagina bestaat niet",
+      "notFoundBody": "De pagina die u zocht is verplaatst of bestaat niet meer.",
+      "backHome": "Terug naar de startpagina"
+    },
+    "en": {
+      "book": "Book appointment",
+      "bookLong": "Book an appointment",
+      "bookHint": "Opens the online scheduler",
+      "call": "Call",
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "menu": "Menu",
+      "close": "Close",
+      "skip": "Skip to content",
+      "hours": "Opening hours",
+      "byAppointment": "By appointment",
+      "closed": "Closed",
+      "language": "Language",
+      "dutch": "Nederlands",
+      "english": "English",
+      "allTreatments": "All treatments",
+      "readMore": "Read more",
+      "backToTreatments": "Back to treatments",
+      "from": "from",
+      "duration": "Duration",
+      "downtime": "Downtime",
+      "result": "Result",
+      "priceLabel": "Starting price",
+      "onThisPage": "On this page",
+      "findUs": "Where to find us",
+      "openMaps": "Open in Google Maps",
+      "footerNote": "Every treatment begins with a consultation.",
+      "vatLabel": "VAT",
+      "copyright": "All rights reserved.",
+      "relatedTreatments": "Other treatments",
+      "notFoundTitle": "This page does not exist",
+      "notFoundBody": "The page you were looking for has moved or no longer exists.",
+      "backHome": "Back to the home page"
+    }
+  }
+}

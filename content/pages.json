@@ -1,0 +1,368 @@
+{
+  "home": {
+    "nl": {
+      "meta": {
+        "title": "Elite Clinics — esthetisch arts Dr. Jhossy Villanueva, Antwerpen",
+        "description": "Esthetische geneeskunde in Antwerpen. Botox, fillers, skinboosters en Aerolase-laser bij Dr. Jhossy Villanueva. Eén arts, van consultatie tot behandeling. Anselmostraat 92."
+      },
+      "eyebrow": "Esthetische geneeskunde — Antwerpen",
+      "h1": "Eén arts, en alle tijd voor één gezicht.",
+      "lede": "Bij Elite Clinics wordt u ontvangen, onderzocht en behandeld door dezelfde persoon: Dr. Jhossy Villanueva. Geen tussenpersonen, geen haast, en geen behandeling waarover u nog twijfelt.",
+      "heroAlt": "Dr. Jhossy Villanueva behandelt een patiënte in haar praktijk aan de Anselmostraat in Antwerpen.",
+
+      "philosophyEyebrow": "Uitgangspunt",
+      "philosophyQuote": "Schoonheid draait niet alleen om het uiterlijk, maar om het versterken van zelfliefde en zelfvertrouwen. Soms is een kleine touch-up precies wat je nodig hebt om echt te stralen.",
+      "philosophyAttrib": "Dr. Jhossy Villanueva",
+      "philosophyBody": [
+        "Elke afspraak begint met een gesprek. Wat stoort u, wat wilt u bereiken, en wat is er in uw geval eigenlijk nodig — soms is dat minder dan u dacht, en soms is het antwoord dat een behandeling niet de juiste stap is.",
+        "Pas als u weet wat er gebeurt, wat het kost en wat u ervan mag verwachten, wordt er iets gedaan."
+      ],
+
+      "treatmentsEyebrow": "Behandelingen",
+      "treatmentsTitle": "Wat er mogelijk is",
+      "treatmentsLede": "Twaalf behandelingen, in vier families. Elke pagina legt uit wat de behandeling inhoudt, hoe lang ze duurt en wat u erna mag verwachten.",
+
+      "doctorEyebrow": "De arts",
+      "doctorTitle": "Dr. Jhossy Villanueva",
+      "doctorLede": "Opgeleid aan de Universidad Complutense de Madrid, opgegroeid in Venezuela, en sinds enkele jaren met een eigen praktijk in Antwerpen.",
+      "doctorLink": "Lees haar verhaal",
+      "doctorAlt": "Dr. Jhossy Villanueva in de deuropening van haar praktijk in Antwerpen.",
+
+      "bandCaption": "Anselmostraat 92, Antwerpen",
+      "bandAlt": "Detail van een behandeling: gehandschoende handen en de witte doktersjas van Dr. Villanueva.",
+
+      "reviewsEyebrow": "Wat patiënten zeggen",
+      "reviewsTitle": "In hun eigen woorden",
+
+      "practicalEyebrow": "Praktisch",
+      "practicalTitle": "Langskomen",
+      "practicalBody": "De praktijk werkt op afspraak. Woensdag en vrijdag zijn er vaste openingsuren; de overige dagen worden in overleg ingepland.",
+
+      "ctaTitle": "Een afspraak begint met een gesprek.",
+      "ctaBody": "U kiest zelf een moment in de online agenda. Liever eerst iets vragen? Bel of stuur een bericht — u krijgt antwoord van de arts."
+    },
+    "en": {
+      "meta": {
+        "title": "Elite Clinics — aesthetic physician Dr. Jhossy Villanueva, Antwerp",
+        "description": "Aesthetic medicine in Antwerp. Botox, fillers, skinboosters and Aerolase laser with Dr. Jhossy Villanueva. One doctor, from consultation to treatment. Anselmostraat 92."
+      },
+      "eyebrow": "Aesthetic medicine — Antwerp",
+      "h1": "One doctor, and all the time for one face.",
+      "lede": "At Elite Clinics you are received, examined and treated by the same person: Dr. Jhossy Villanueva. No intermediaries, no rush, and no treatment you are still unsure about.",
+      "heroAlt": "Dr. Jhossy Villanueva treating a patient at her practice on Anselmostraat in Antwerp.",
+
+      "philosophyEyebrow": "Starting point",
+      "philosophyQuote": "Beauty is not only about how you look, but about strengthening self-love and confidence. Sometimes a small touch-up is exactly what you need in order to shine.",
+      "philosophyAttrib": "Dr. Jhossy Villanueva",
+      "philosophyBody": [
+        "Every appointment starts with a conversation. What bothers you, what do you want to achieve, and what does your case actually call for — sometimes that is less than you expected, and sometimes the answer is that a treatment is not the right step.",
+        "Nothing is done until you know what will happen, what it costs and what you may expect from it."
+      ],
+
+      "treatmentsEyebrow": "Treatments",
+      "treatmentsTitle": "What is possible",
+      "treatmentsLede": "Twelve treatments, in four families. Each page explains what the treatment involves, how long it takes and what to expect afterwards.",
+
+      "doctorEyebrow": "The doctor",
+      "doctorTitle": "Dr. Jhossy Villanueva",
+      "doctorLede": "Trained at the Universidad Complutense de Madrid, raised in Venezuela, and running her own practice in Antwerp for several years now.",
+      "doctorLink": "Read her story",
+      "doctorAlt": "Dr. Jhossy Villanueva in the doorway of her practice in Antwerp.",
+
+      "bandCaption": "Anselmostraat 92, Antwerp",
+      "bandAlt": "Detail of a treatment: gloved hands and Dr. Villanueva's white coat.",
+
+      "reviewsEyebrow": "What patients say",
+      "reviewsTitle": "In their own words",
+
+      "practicalEyebrow": "Practical",
+      "practicalTitle": "Visiting",
+      "practicalBody": "The practice works by appointment. Wednesday and Friday have fixed opening hours; the other days are scheduled by arrangement.",
+
+      "ctaTitle": "An appointment starts with a conversation.",
+      "ctaBody": "Choose a time yourself in the online scheduler. Prefer to ask something first? Call or send a message — the doctor answers."
+    }
+  },
+
+  "about": {
+    "nl": {
+      "meta": {
+        "title": "Over Dr. Jhossy Villanueva — esthetisch arts in Antwerpen",
+        "description": "Dr. Jhossy Villanueva: van Venezuela via de Universidad Complutense de Madrid naar een eigen praktijk voor esthetische geneeskunde in Antwerpen."
+      },
+      "eyebrow": "Over mij",
+      "h1": "Dr. Jhossy Villanueva",
+      "lede": "Esthetisch arts. Eén praktijk, één paar handen, en de overtuiging dat het resultaat er niet uit hoort te zien alsof er iets is gedaan.",
+      "portraitAlt": "Portret van Dr. Jhossy Villanueva in haar praktijk in Antwerpen.",
+      "chapters": [
+        {
+          "eyebrow": "Venezuela",
+          "title": "Waar het begon",
+          "body": [
+            "Dr. Jhossy Villanueva groeide op in Venezuela. De keuze voor de geneeskunde kwam vroeg; de weg ernaartoe liep via Spanje."
+          ]
+        },
+        {
+          "eyebrow": "Madrid",
+          "title": "De opleiding",
+          "body": [
+            "Ze studeerde geneeskunde aan de Universidad Complutense de Madrid. Daarna volgde ervaring in verschillende medische disciplines — een brede basis die ze nog dagelijks gebruikt, omdat een gezicht beoordelen begint bij de anatomie eronder."
+          ]
+        },
+        {
+          "eyebrow": "De overstap",
+          "title": "Naar de esthetische geneeskunde",
+          "body": [
+            "Wat haar naar de cosmetische geneeskunde bracht, was niet de techniek maar het gesprek: het verschil dat het maakt wanneer iemand zich weer herkent in de spiegel.",
+            "Ze benadrukt dat schoonheid niet alleen over het uiterlijk gaat, maar ook over zelfliefde en zelfvertrouwen. Soms is een kleine touch-up alles wat nodig is."
+          ]
+        },
+        {
+          "eyebrow": "Antwerpen",
+          "title": "De eigen praktijk",
+          "body": [
+            "Elite Clinics is haar eigen praktijk aan de Anselmostraat. Zij doet de consultatie, zij doet de behandeling, en zij is degene die u nadien terugziet.",
+            "Dat is een bewuste keuze. Het betekent minder afspraken per dag, en meer tijd per afspraak."
+          ]
+        }
+      ],
+      "quote": "Zorg van binnenuit goed voor jezelf, en je schoonheid zal door je huid heen stralen.",
+      "closingTitle": "Kennismaken",
+      "closingBody": "Een eerste afspraak is een consultatie. Er wordt niets behandeld waarover u nog twijfelt."
+    },
+    "en": {
+      "meta": {
+        "title": "About Dr. Jhossy Villanueva — aesthetic physician in Antwerp",
+        "description": "Dr. Jhossy Villanueva: from Venezuela via the Universidad Complutense de Madrid to her own aesthetic medicine practice in Antwerp."
+      },
+      "eyebrow": "About me",
+      "h1": "Dr. Jhossy Villanueva",
+      "lede": "Aesthetic physician. One practice, one pair of hands, and the conviction that a result should not look as though something was done.",
+      "portraitAlt": "Portrait of Dr. Jhossy Villanueva at her practice in Antwerp.",
+      "chapters": [
+        {
+          "eyebrow": "Venezuela",
+          "title": "Where it started",
+          "body": [
+            "Dr. Jhossy Villanueva grew up in Venezuela. The decision to study medicine came early; the route there went through Spain."
+          ]
+        },
+        {
+          "eyebrow": "Madrid",
+          "title": "The training",
+          "body": [
+            "She read medicine at the Universidad Complutense de Madrid, and went on to gain experience across several medical disciplines — a broad foundation she still uses daily, because assessing a face begins with the anatomy underneath it."
+          ]
+        },
+        {
+          "eyebrow": "The move",
+          "title": "Into aesthetic medicine",
+          "body": [
+            "What drew her to cosmetic medicine was not the technique but the conversation: the difference it makes when someone recognises themselves in the mirror again.",
+            "She is clear that beauty is not only about appearance, but also about self-love and confidence. Sometimes a small touch-up is all it takes."
+          ]
+        },
+        {
+          "eyebrow": "Antwerp",
+          "title": "Her own practice",
+          "body": [
+            "Elite Clinics is her own practice on Anselmostraat. She does the consultation, she does the treatment, and she is the one who sees you afterwards.",
+            "That is a deliberate choice. It means fewer appointments in a day, and more time in each one."
+          ]
+        }
+      ],
+      "quote": "Take good care of yourself from within, and your beauty will shine through your skin.",
+      "closingTitle": "Getting to know each other",
+      "closingBody": "A first appointment is a consultation. Nothing is treated that you are still unsure about."
+    }
+  },
+
+  "clinic": {
+    "nl": {
+      "meta": {
+        "title": "De kliniek — Elite Clinics, Anselmostraat 92 Antwerpen",
+        "description": "De praktijk van Elite Clinics aan de Anselmostraat 92 in Antwerpen: één behandelkamer, daglicht, en afspraken die elkaar niet overlappen."
+      },
+      "eyebrow": "De kliniek",
+      "h1": "Anselmostraat 92",
+      "lede": "Een kleine praktijk in Antwerpen 2018. Eén behandelkamer, daglicht, en een agenda die zo is ingericht dat afspraken elkaar niet overlappen.",
+      "bandAlt": "Behandelruimte van Elite Clinics met daglicht door het raam.",
+      "sections": [
+        {
+          "eyebrow": "De ruimte",
+          "title": "Klein, met opzet",
+          "body": [
+            "Er is één behandelkamer. Dat beperkt het aantal afspraken per dag, en dat is precies de bedoeling: u zit niet in een wachtzaal met vier anderen, en de afspraak vóór u loopt niet in de uwe.",
+            "De kamer kijkt uit op straat en werkt op daglicht. Dat is geen detail — bij het beoordelen van een huid maakt de kwaliteit van het licht een reëel verschil."
+          ]
+        },
+        {
+          "eyebrow": "Het bezoek",
+          "title": "Hoe een afspraak verloopt",
+          "body": [
+            "U wordt door Dr. Villanueva zelf ontvangen. Het eerste deel van de afspraak is een gesprek: uw voorgeschiedenis, uw medicatie, wat u stoort en wat u wilt bereiken.",
+            "Daarna volgt een beoordeling van de huid en het gezicht. Pas dan wordt er een voorstel gedaan, met de prijs erbij. Wat u daarna beslist, beslist u."
+          ]
+        },
+        {
+          "eyebrow": "Nadien",
+          "title": "Wat erop volgt",
+          "body": [
+            "U krijgt mee wat u de eerste dagen wel en niet doet. Bij twijfel belt u — u krijgt de arts, niet een balie.",
+            "Bij behandelingen die in kuurvorm worden gegeven, wordt de volgende afspraak meteen ingepland."
+          ]
+        }
+      ]
+    },
+    "en": {
+      "meta": {
+        "title": "The clinic — Elite Clinics, Anselmostraat 92 Antwerp",
+        "description": "The Elite Clinics practice at Anselmostraat 92 in Antwerp: one treatment room, daylight, and appointments that do not overlap."
+      },
+      "eyebrow": "The clinic",
+      "h1": "Anselmostraat 92",
+      "lede": "A small practice in Antwerp 2018. One treatment room, daylight, and a diary arranged so that appointments do not run into each other.",
+      "bandAlt": "The Elite Clinics treatment room with daylight from the window.",
+      "sections": [
+        {
+          "eyebrow": "The space",
+          "title": "Small, on purpose",
+          "body": [
+            "There is one treatment room. That limits the number of appointments in a day, which is exactly the point: you are not sitting in a waiting room with four other people, and the appointment before yours does not run into yours.",
+            "The room faces the street and works on daylight. That is not a detail — when assessing skin, the quality of the light makes a real difference."
+          ]
+        },
+        {
+          "eyebrow": "The visit",
+          "title": "How an appointment goes",
+          "body": [
+            "Dr. Villanueva receives you herself. The first part of the appointment is a conversation: your history, your medication, what bothers you and what you want to achieve.",
+            "Then comes an assessment of the skin and the face. Only then is a proposal made, with the price attached. What you decide after that is yours to decide."
+          ]
+        },
+        {
+          "eyebrow": "Afterwards",
+          "title": "What follows",
+          "body": [
+            "You leave knowing what to do and what to avoid over the first few days. If in doubt, you call — and you get the doctor, not a front desk.",
+            "For treatments given as a course, the next appointment is booked straight away."
+          ]
+        }
+      ]
+    }
+  },
+
+  "contact": {
+    "nl": {
+      "meta": {
+        "title": "Contact — Elite Clinics, Anselmostraat 92 Antwerpen",
+        "description": "Elite Clinics, Anselmostraat 92, 2018 Antwerpen. Bel +32 472 24 26 88, mail Eliteclinics@outlook.be of maak online een afspraak."
+      },
+      "eyebrow": "Contact",
+      "h1": "Contact",
+      "lede": "Een afspraak maakt u het snelst online. Voor een vraag vooraf belt of mailt u — u krijgt antwoord van de arts zelf.",
+      "addressTitle": "Adres",
+      "reachTitle": "Bereikbaar",
+      "bookTitle": "Afspraak",
+      "bookBody": "De online agenda toont de beschikbare momenten. U kiest de behandeling en het tijdstip; de bevestiging komt per e-mail."
+    },
+    "en": {
+      "meta": {
+        "title": "Contact — Elite Clinics, Anselmostraat 92 Antwerp",
+        "description": "Elite Clinics, Anselmostraat 92, 2018 Antwerp. Call +32 472 24 26 88, email Eliteclinics@outlook.be or book online."
+      },
+      "eyebrow": "Contact",
+      "h1": "Contact",
+      "lede": "The quickest way to book is online. For a question beforehand, call or email — the doctor answers herself.",
+      "addressTitle": "Address",
+      "reachTitle": "Getting in touch",
+      "bookTitle": "Booking",
+      "bookBody": "The online scheduler shows the available times. You choose the treatment and the slot; confirmation arrives by email."
+    }
+  },
+
+  "treatmentsIndex": {
+    "nl": {
+      "meta": {
+        "title": "Behandelingen — Elite Clinics Antwerpen",
+        "description": "Alle behandelingen bij Elite Clinics in Antwerpen: botox, fillers, skinboosters, Aerolase-laser, PRP, Sculptra en meer. Met prijs en duur per behandeling."
+      },
+      "eyebrow": "Behandelingen",
+      "h1": "Twaalf behandelingen, vier families.",
+      "lede": "Welke behandeling geschikt is, hangt af van uw huid en van wat u wilt bereiken. Deze pagina's leggen uit wat elke behandeling inhoudt — de keuze maakt u samen met de arts.",
+      "bandAlt": "Gehandschoende handen tijdens een behandeling in de praktijk van Elite Clinics."
+    },
+    "en": {
+      "meta": {
+        "title": "Treatments — Elite Clinics Antwerp",
+        "description": "All treatments at Elite Clinics in Antwerp: botox, fillers, skinboosters, Aerolase laser, PRP, Sculptra and more. With price and duration per treatment."
+      },
+      "eyebrow": "Treatments",
+      "h1": "Twelve treatments, four families.",
+      "lede": "Which treatment is appropriate depends on your skin and on what you want to achieve. These pages explain what each one involves — the choice is made together with the doctor.",
+      "bandAlt": "Gloved hands during a treatment at the Elite Clinics practice."
+    }
+  },
+
+  "pricesPage": {
+    "nl": {
+      "meta": {
+        "title": "Tarieven — Elite Clinics Antwerpen",
+        "description": "De tarieven van Elite Clinics in Antwerpen. Botox vanaf €140, lipfiller vanaf €200, PRP €250. Elke behandeling begint met een consultatie."
+      },
+      "eyebrow": "Tarieven",
+      "h1": "Tarieven",
+      "lede": "Elke behandeling begint met een consultatie. Wat er in uw geval nodig is wordt daar bepaald — en vóór er iets gebeurt, weet u wat het wordt."
+    },
+    "en": {
+      "meta": {
+        "title": "Prices — Elite Clinics Antwerp",
+        "description": "The prices of Elite Clinics in Antwerp. Botox from €140, lip filler from €200, PRP €250. Every treatment begins with a consultation."
+      },
+      "eyebrow": "Prices",
+      "h1": "Prices",
+      "lede": "Every treatment begins with a consultation. What is needed in your case is decided there — and before anything happens, you know what it will be."
+    }
+  },
+
+  "faqPage": {
+    "nl": {
+      "meta": {
+        "title": "Veelgestelde vragen — Elite Clinics Antwerpen",
+        "description": "Praktische vragen over een afspraak bij Elite Clinics in Antwerpen: de eerste consultatie, hersteltijd, wat u meebrengt en hoe u afzegt."
+      },
+      "eyebrow": "Veelgestelde vragen",
+      "h1": "Wat u wilt weten voordat u komt.",
+      "lede": "Staat uw vraag er niet bij, bel dan of stuur een bericht. U krijgt antwoord van de arts, niet van een callcenter."
+    },
+    "en": {
+      "meta": {
+        "title": "Frequently asked questions — Elite Clinics Antwerp",
+        "description": "Practical questions about an appointment at Elite Clinics in Antwerp: the first consultation, downtime, what to bring and how to cancel."
+      },
+      "eyebrow": "Frequently asked questions",
+      "h1": "What you want to know before you come.",
+      "lede": "If your question is not here, call or send a message. You get an answer from the doctor, not from a call centre."
+    }
+  },
+
+  "reviews": [
+    {
+      "id": "paola",
+      "name": "Paola",
+      "publish": true,
+      "lang": "en",
+      "nl": "Ik heb een geweldige ervaring gehad met Dr. Jhossy. Zij deed een paar maanden geleden mijn niet-chirurgische neuscorrectie en ik ben erg blij met het resultaat. Ze nam de tijd om te begrijpen wat ik wilde, legde alles duidelijk uit en leverde een mooi, natuurlijk resultaat. De behandeling was snel en pijnloos, en heeft mijn zelfvertrouwen goed gedaan.",
+      "en": "I had an amazing experience with Dr. Jhossy. She did my non-surgical rhinoplasty a few months ago, and I'm thrilled with the results. She took the time to understand my goals, explained everything clearly, and delivered a beautifully natural look. The procedure was quick, painless, and boosted my confidence."
+    },
+    {
+      "id": "celine",
+      "name": "CéLINE",
+      "publish": false,
+      "withheldReason": "Testimonial names a practitioner called ‘Diaz’, not Dr. Villanueva. Held back until the client confirms who that is. See CLIENT_ACTIONS.md (F-003).",
+      "lang": "nl",
+      "nl": "Voor mij was botox iets nieuws. Ik onderging mijn eerste botox behandeling bij Diaz. Ze is zeer professioneel, weet waarmee ze bezig is, geeft correct advies op maat, stelt je gerust.",
+      "en": "Botox was new to me. I had my first botox treatment with Diaz. She is very professional, knows what she is doing, gives correct tailored advice, and puts you at ease."
+    }
+  ]
+}
