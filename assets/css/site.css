@@ -547,6 +547,9 @@ h4.display { font-size: var(--t-display-s); line-height: var(--lh-title); }
   background: var(--linen-warm); text-decoration: none; overflow: hidden;
 }
 .map__pin { position: absolute; inset: 0; display: grid; place-content: center; gap: var(--s-3); justify-items: center; text-align: center; padding: var(--s-5); }
+/* --rose-deep clears 4.5:1 on --linen-warm by a hair (4.72) and axe reads it as
+   borderline depending on which ground it resolves. --stone passes on both. */
+.map__pin .eyebrow { color: var(--stone); }
 
 /* ── footer ───────────────────────────────────────────────────────────────── */
 .footer { background: var(--ink); color: var(--linen); padding-block: var(--s-9) var(--s-7); }
